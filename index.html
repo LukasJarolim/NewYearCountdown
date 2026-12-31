@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="cz">
+  <head>
+    <meta charset="utf-8">
+    <title>Odpočet půlnoci</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>Odpočet do půlnoci Nového roku</h1>
+    <p>Dny: <progress id="progDays" min="0" max="366"></progress> <span id="spanDays">060</span> </p>
+    <p>Hodiny: <progress id="progHours" min="0" max="23"></progress> <span id="spanHours">06</span>  </p>
+    <p>Minuty: <progress id="progMinutes" min="0" max="59"></progress> <span id="spanMinutes">06</span>  </p> 
+    <p>Sekundy: <progress id="progSeconds" min="0" max="59"></progress> <span id="spanSeconds">06</span>  </p>
+    <p>Milisekundy: <progress id="progMiliseconds" min="0" max="999"></progress> <span id="spanMiliseconds">999</span> </p>
+    <p>Celkem ze dne: <progress id="progTotalDay" min="0" max="86399999"></progress> <span>    </span></p>
+    <p>Celkem z roku: <progress id="progTotalYear" min="0" max="86399999"></progress> <span>    </span></p>
+    <h2>Čas ve formátu: <span id="timeText">00:00:00.000</span></h2>
+  </body>
+  <script src="index.js"></script>
+</html>
